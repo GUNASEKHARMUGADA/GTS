@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Bitter:wght@100..900&family=Dancing+Script:wght@400..700&family=Heebo:wght@100..900&family=Kalam:wght@300;400;700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Monomakh&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+PhagsPa&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playwrite+AU+VIC+Guides&family=Playwrite+NL+Guides&family=Playwrite+TZ+Guides&family=Playwrite+US+Trad+Guides&family=Playwrite+VN+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <title>Index page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 5%;
+            background-image: url("https://static.vecteezy.com/system/resources/previews/010/518/831/non_2x/digital-finance-and-banking-investment-service-in-futuristic-background-bank-building-with-online-growth-graph-investment-secure-money-and-financial-innovation-technology-vector.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .container {
+            background-color: rgb(244, 231, 200);
+            border-radius: 25px;
+            padding: 10px;
+        }
+
+        h1 {
+            color: rgb(7, 75, 101);
+            font-family: sans-serif;
+        }
+
+        p {
+            font-size: 1.2rem;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: 100;
+        }
+
+        button {
+            font-size: 1.5rem;
+            background-color: rgb(218, 143, 230);
+            border-radius: 10px;
+            padding: 10px;
+            outline: none;
+            border: none;
+            margin-bottom: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            margin-left: 10px;
+            margin-right: 40px;
+        }
+
+        button:hover {
+            background-color: rgb(193, 217, 237);
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <center>
+            <h1>WELCOME TO ATM APPLICATION</h1>
+            <p>I developed a simple ATM application using Python and Flask to simulate basic banking operations. The application
+                allows users to perform essential tasks such as checking account balance, depositing money, withdrawing
+                funds, and exiting the system. It includes user authentication through a PIN system and handles error
+                checking, such as insufficient balance during withdrawals. </p>
+            <a href="{{url_for('register')}}"><button>Register</button></a>
+            <button>Login</button>
+        </center>
+    </div>
+</body>
+
+</html>
